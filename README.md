@@ -14,16 +14,16 @@ Ages are in packet slots: one slot is the time to send one packet. A layout is w
 
 | File in `data/` | Result in the paper | Kind of data |
 |---|---|---|
-| `table3_longest_useful_burst.csv` | Table 3 | computed |
-| `table4_table6_main_example.csv` | Tables 4 and 6 (all but TESLA) | computed |
+| `table3_longest_useful_burst.csv` | Table 3 |
+| `table4_table6_main_example.csv` | Tables 4 and 6 (all but TESLA) | . |
 | `tesla_reference.csv` | Table 4, TESLA row | simulated |
-| `table5_scheme_comparison.csv` | Table 5 and the hybrid cases in Section VIII-C | computed |
+| `table5_scheme_comparison.csv` | Table 5 and the hybrid cases in Section VIII-C | . |
 | `table7_interleaving.csv` | Table 7 | simulated |
 | `table8_processing_times.csv` | Table 8 | measured on a cloud virtual machine, not on embedded hardware |
-| `figure3_validation.csv` | Fig. 3 | computed and simulated |
-| `figure4_redundancy.csv` | Fig. 4 | computed |
-| `figure5_packet_size_sweep.csv` | Fig. 5 | computed |
-| `figure6_percentiles.csv` | Fig. 6 | computed |
+| `figure3_validation.csv` | Fig. 3 | . and simulated |
+| `figure4_redundancy.csv` | Fig. 4 | . |
+| `figure5_packet_size_sweep.csv` | Fig. 5 | . |
+| `figure6_percentiles.csv` | Fig. 6 | . |
 | `flocklab_links.csv` | the 176 recorded links | from FlockLab records |
 | `flocklab_designed_layouts.csv` | Table 9 and Fig. 7b | from FlockLab records |
 | `flocklab_fixed_layouts.csv` | Table 9 (redundancy), Table 10 and Fig. 7a | from FlockLab records |
@@ -32,14 +32,14 @@ Ages are in packet slots: one slot is the time to send one packet. A layout is w
 | `orbit_links.csv` | ORBIT results in Sections VIII-G and VIII-J | from ORBIT records |
 | `prototype_runs.csv` | prototype ages in Section VIII-A | real signatures and erasure code, generated losses |
 | `prototype_tampering.csv` | altered packets in Section VIII-A | real signatures and erasure code |
-| `grouping_rule.csv` | square-root rule in Section VIII-E | computed |
-| `wrong_channel_estimates.csv` | wrong estimates in Section VIII-E | computed |
-| `validation_simulation.csv` | 80 random settings in Section VIII-A | computed and simulated |
-| `validation_independent_blocks.csv` | 1332 settings for Theorem 2 | computed |
-| `validation_long_burst.csv` | 300 layouts for Theorem 3 | computed |
-| `validation_distribution.csv` | 400 layouts for Proposition 1 | computed |
-| `validation_a99.csv` | six layouts for the 99% age | computed and simulated |
-| `validation_single_switch.csv` | 72 combinations after Corollary 1 | computed |
+| `grouping_rule.csv` | square-root rule in Section VIII-E | . |
+| `wrong_channel_estimates.csv` | wrong estimates in Section VIII-E | . |
+| `validation_simulation.csv` | 80 random settings in Section VIII-A | . and simulated |
+| `validation_independent_blocks.csv` | 1332 settings for Theorem 2 | . |
+| `validation_long_burst.csv` | 300 layouts for Theorem 3 | . |
+| `validation_distribution.csv` | 400 layouts for Proposition 1 | . |
+| `validation_a99.csv` | six layouts for the 99% age | . and simulated |
+| `validation_single_switch.csv` | 72 combinations after Corollary 1 | . |
 
 Figs. 1 and 2 are drawings and hold no data.
 
@@ -47,7 +47,7 @@ Figs. 1 and 2 are drawings and hold no data.
 
 Please download these from their owners and cite them.
 
-1. **FlockLab.** R. Jacob, R. Da Forno, R. Trüb, A. Biri and L. Thiele, "Wireless link quality estimation on FlockLab - and beyond", Zenodo, https://doi.org/10.5281/zenodo.3731498, licence CC BY 4.0. Needed files: `2019-07_preprocessed_all.zip`, `2019-08_preprocessed_all.zip` and `2019-09_preprocessed_all.zip`. The `flocklab_*.csv` files and `multicast_groups.csv` are our results computed from these records.
+1. **FlockLab.** R. Jacob, R. Da Forno, R. Trüb, A. Biri and L. Thiele, "Wireless link quality estimation on FlockLab - and beyond", Zenodo, https://doi.org/10.5281/zenodo.3731498, licence CC BY 4.0. Needed files: `2019-07_preprocessed_all.zip`, `2019-08_preprocessed_all.zip` and `2019-09_preprocessed_all.zip`. The `flocklab_*.csv` files and `multicast_groups.csv` are our results . from these records.
 2. **ORBIT.** S. K. Kaul, I. Seskar and M. Gruteser, "CRAWDAD rutgers/noise", IEEE DataPort, https://doi.org/10.15783/C7B59W. We used the copy in `datasets/trace1_Rutgers/data` of https://github.com/gcerar/link-quality-estimation. `orbit_links.csv` holds only our results, not the records.
 
 ## Run the code
