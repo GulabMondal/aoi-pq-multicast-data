@@ -15,15 +15,15 @@ Ages are in packet slots: one slot is the time to send one packet. A layout is w
 | File in `data/` | Result in the paper | Kind of data |
 |---|---|---|
 | `table3_longest_useful_burst.csv` | Table 3 |
-| `table4_table6_main_example.csv` | Tables 4 and 6 (all but TESLA) | . |
+| `table4_table6_main_example.csv` | Tables 4 and 6 (all but TESLA) | --- |
 | `tesla_reference.csv` | Table 4, TESLA row | simulated |
-| `table5_scheme_comparison.csv` | Table 5 and the hybrid cases in Section VIII-C | . |
+| `table5_scheme_comparison.csv` | Table 5 and the hybrid cases in Section VIII-C | ---- |
 | `table7_interleaving.csv` | Table 7 | simulated |
 | `table8_processing_times.csv` | Table 8 | measured on a cloud virtual machine, not on embedded hardware |
-| `figure3_validation.csv` | Fig. 3 | . and simulated |
-| `figure4_redundancy.csv` | Fig. 4 | . |
-| `figure5_packet_size_sweep.csv` | Fig. 5 | . |
-| `figure6_percentiles.csv` | Fig. 6 | . |
+| `figure3_validation.csv` | Fig. 3 |  simulated |
+| `figure4_redundancy.csv` | Fig. 4 | ---- |
+| `figure5_packet_size_sweep.csv` | Fig. 5 | ----- |
+| `figure6_percentiles.csv` | Fig. 6 | ---- |
 | `flocklab_links.csv` | the 176 recorded links | from FlockLab records |
 | `flocklab_designed_layouts.csv` | Table 9 and Fig. 7b | from FlockLab records |
 | `flocklab_fixed_layouts.csv` | Table 9 (redundancy), Table 10 and Fig. 7a | from FlockLab records |
@@ -32,14 +32,14 @@ Ages are in packet slots: one slot is the time to send one packet. A layout is w
 | `orbit_links.csv` | ORBIT results in Sections VIII-G and VIII-J | from ORBIT records |
 | `prototype_runs.csv` | prototype ages in Section VIII-A | real signatures and erasure code, generated losses |
 | `prototype_tampering.csv` | altered packets in Section VIII-A | real signatures and erasure code |
-| `grouping_rule.csv` | square-root rule in Section VIII-E | . |
-| `wrong_channel_estimates.csv` | wrong estimates in Section VIII-E | . |
-| `validation_simulation.csv` | 80 random settings in Section VIII-A | . and simulated |
-| `validation_independent_blocks.csv` | 1332 settings for Theorem 2 | . |
-| `validation_long_burst.csv` | 300 layouts for Theorem 3 | . |
-| `validation_distribution.csv` | 400 layouts for Proposition 1 | . |
-| `validation_a99.csv` | six layouts for the 99% age | . and simulated |
-| `validation_single_switch.csv` | 72 combinations after Corollary 1 | . |
+| `grouping_rule.csv` | square-root rule in Section VIII-E | ---- |
+| `wrong_channel_estimates.csv` | wrong estimates in Section VIII-E | --- |
+| `validation_simulation.csv` | 80 random settings in Section VIII-A | simulated |
+| `validation_independent_blocks.csv` | 1332 settings for Theorem 2 | ---- |
+| `validation_long_burst.csv` | 300 layouts for Theorem 3 | ---- |
+| `validation_distribution.csv` | 400 layouts for Proposition 1 | ---- |
+| `validation_a99.csv` | six layouts for the 99% age | simulated |
+| `validation_single_switch.csv` | 72 combinations after Corollary 1 | ---- |
 
 Figs. 1 and 2 are drawings and hold no data.
 
