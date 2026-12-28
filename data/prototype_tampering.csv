@@ -1,0 +1,4 @@
+test,expected_result,times_observed,trials
+"coded batch, one altered packet",batch rejected,500,500
+"SAIDA, one altered packet",altered packet dropped and the others kept,500,500
+coded batch replayed under another group number,batch rejected,1,1

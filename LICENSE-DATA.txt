@@ -1,0 +1,6 @@
+The files in data/ and code/data/ are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Gulab Kumar Mondal, Dharampal Singh, Biswarup Neogi, Sanjeev Kumar Ojha, Raman Saurabh
+
+The flocklab_*.csv files, multicast_groups.csv, and real_links.json, real_groups.json, trace_results2.json and group_info.json are derived from the FlockLab dataset of R. Jacob et al., https://doi.org/10.5281/zenodo.3731498, CC BY 4.0. Changes: the loss records were reduced to fitted channel values and computed ages.

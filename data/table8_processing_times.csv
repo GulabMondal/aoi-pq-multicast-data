@@ -1,0 +1,13 @@
+item,operation,median_microseconds,percentile95_microseconds
+Ed25519,sign,55.5,67.4
+Ed25519,verify,126.5,139.0
+ML-DSA-44,sign,475.9,1497.3
+ML-DSA-44,verify,133.8,148.8
+ML-DSA-65,sign,806.6,2491.8
+ML-DSA-65,verify,199.9,218.9
+ML-DSA-87,sign,954.5,2649.2
+ML-DSA-87,verify,307.5,331.0
+batch 9 of 15,send,521.9,1491.7
+batch 9 of 15,receive,176.7,193.2
+SAIDA 6 of 11,send,485.4,1445.7
+SAIDA 6 of 11,receive,138.8,157.5

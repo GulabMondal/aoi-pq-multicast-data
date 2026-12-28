@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the paper."
+title: "Data and code for: Age of Information in Post-Quantum Authenticated Multicast over Bursty Channels: Joint Signature Batching and Redundancy Allocation"
+type: dataset
+authors:
+  - family-names: Mondal
+    given-names: Gulab Kumar
+  - family-names: Singh
+    given-names: Dharampal
+  - family-names: Neogi
+    given-names: Biswarup
+  - family-names: Ojha
+    given-names: Sanjeev Kumar
+  - family-names: Saurabh
+    given-names: Raman
