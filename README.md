@@ -2,7 +2,7 @@
 
 Gulab Kumar Mondal, Dharampal Singh, Biswarup Neogi, Sanjeev Kumar Ojha and Raman Saurabh
 
-Contact: Gulab Kumar Mondal, gulabmondal121@gmail.com
+Contact: Gulab Kumar Mondal, gulabkrmondal@gmail.com
 
 - `data/`: every table, plotted curve and check of the paper as CSV files. `DATA_DICTIONARY.md` explains each column.
 - `code/`: programs that produce these files. `code/data/` holds the same results in the form that the programs read.
